@@ -1,0 +1,10 @@
+{
+    "version": 3,
+    "file": "Usuario.js",
+    "sourceRoot": "",
+    "sources": [
+        "Usuario.ts"
+    ],
+    "names": [],
+    "mappings": ";;;AAAA,MAAa,OAAO;IAGL;IACA;IAFX,YACW,EAAU,EACV,MAAc;QADd,OAAE,GAAF,EAAE,CAAQ;QACV,WAAM,GAAN,MAAM,CAAQ;IACtB,CAAC;CAEP;AAPD,0BAOC"
+}

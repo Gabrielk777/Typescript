@@ -1,0 +1,10 @@
+{
+    "version": 3,
+    "file": "Usuario.d.ts",
+    "sourceRoot": "",
+    "sources": [
+        "Usuario.ts"
+    ],
+    "names": [],
+    "mappings": "AAAA,qBAAa,OAAO;IAGL,EAAE,EAAE,MAAM;IACV,MAAM,EAAE,MAAM;gBADd,EAAE,EAAE,MAAM,EACV,MAAM,EAAE,MAAM;CAG5B"
+}
